@@ -1,6 +1,6 @@
-## Hello! 👋
+## Heyo!👋 :3
 
-Australian & Autistic Programming *"newbie"* learning Software Development in **Java & Kotlin**.
+Australian & Autistic Programming *"newbie"*, but also does Digital Art.
 
 <!--
 **Bennyz7834/Bennyz7834** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
